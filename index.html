@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexandros Vaughan | PhD Researcher</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#10b981',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .serif-italic { font-family: 'Playfair Display', serif; font-style: italic; }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+        }
+        .dark .glass-nav {
+            background: rgba(15, 23, 42, 0.8);
+        }
+        html { scroll-behavior: smooth; }
+        .section-fade { transition: opacity 0.5s ease-out, transform 0.5s ease-out; }
+    </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors duration-300">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 z-50 w-full glass-nav border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-serif italic font-bold text-primary tracking-tight" id="brand-name">Scholarly Synthesis</a>
+            
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#home" class="nav-link hover:text-primary transition-colors" data-en="Home" data-zh="首页">Home</a>
+                <a href="#about" class="nav-link hover:text-primary transition-colors" data-en="About" data-zh="关于">About</a>
+                <a href="#research" class="nav-link hover:text-primary transition-colors" data-en="Research" data-zh="研究">Research</a>
+                <a href="#publications" class="nav-link hover:text-primary transition-colors" data-en="Publications" data-zh="论文">Publications</a>
+                <a href="#experience" class="nav-link hover:text-primary transition-colors" data-en="Experience" data-zh="经历">Experience</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button onclick="toggleLang()" class="p-2 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-lg text-primary transition-all">
+                    <i data-lucide="languages" class="w-5 h-5"></i>
+                </button>
+                <button onclick="toggleTheme()" class="p-2 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-lg text-primary transition-all">
+                    <i data-lucide="moon" id="theme-icon" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-6 pt-32">
+        
+        <!-- Hero Section -->
+        <section id="home" class="min-h-[70vh] flex flex-col lg:flex-row items-center gap-12 mb-24">
+            <div class="lg:w-7/12 space-y-8">
+                <div>
+                    <span class="text-primary font-bold tracking-widest text-xs uppercase mb-4 block" data-en="PhD Researcher @ Computer Vision Lab" data-zh="计算机视觉实验室博士研究员">PhD Researcher @ Computer Vision Lab</span>
+                    <h1 class="text-6xl md:text-8xl font-bold leading-none tracking-tight">
+                        <span data-en="Alexandros" data-zh="亚历山德罗斯">Alexandros</span> <br>
+                        <span class="serif-italic font-normal text-primary" data-en="Vaughan." data-zh="沃恩">Vaughan.</span>
+                    </h1>
+                </div>
+                <p class="text-xl text-slate-600 dark:text-slate-400 max-w-xl leading-relaxed" data-en="Advancing the frontiers of Multimodal Learning and Generative Models to decode visual complexity." data-zh="推进多模态学习和生成模型的前沿，解码视觉复杂性。">
+                    Advancing the frontiers of Multimodal Learning and Generative Models to decode visual complexity.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#" class="flex items-center gap-2 px-6 py-3 bg-primary text-white font-medium rounded-full hover:opacity-90 transition-all shadow-lg">
+                        <i data-lucide="graduation-cap" class="w-5 h-5"></i> <span data-en="Google Scholar" data-zh="谷歌学术">Google Scholar</span>
+                    </a>
+                    <a href="#" class="flex items-center gap-2 px-6 py-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 font-medium rounded-full hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                        <i data-lucide="linkedin" class="w-5 h-5"></i> <span data-en="LinkedIn" data-zh="领英">LinkedIn</span>
+                    </a>
+                </div>
+            </div>
+            <div class="lg:w-5/12 relative aspect-square w-full max-w-md">
+                <div class="absolute inset-0 bg-primary/10 rounded-2xl overflow-hidden shadow-2xl border-4 border-white dark:border-slate-800">
+                    <img src="https://picsum.photos/seed/research/800/800" alt="Research" class="w-full h-full object-cover mix-blend-multiply opacity-80" referrerPolicy="no-referrer">
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md p-6 shadow-xl max-w-[220px] rounded-xl border border-slate-200 dark:border-slate-800">
+                    <p class="text-[10px] uppercase tracking-[0.2em] font-bold text-primary mb-2" data-en="Current SOTA" data-zh="当前 SOTA">Current SOTA</p>
+                    <p class="text-sm font-medium leading-snug italic" data-en="Bridging the gap between pixel-level restoration and semantic reasoning." data-zh="弥合像素级修复与语义推理之间的鸿沟。">"Bridging the gap between pixel-level restoration and semantic reasoning."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24 border-t border-slate-200 dark:border-slate-800">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-16">
+                <div class="md:col-span-4">
+                    <h2 class="text-5xl font-bold mb-6" data-en="About Me" data-zh="关于我">About Me</h2>
+                    <div class="w-16 h-1 bg-primary rounded-full mb-8"></div>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed" data-en="I am a PhD researcher dedicated to solving complex visual problems through the lens of machine learning and mathematical modeling." data-zh="我是一名致力于通过机器学习和数学建模解决复杂视觉问题的博士研究员。">
+                        I am a PhD researcher dedicated to solving complex visual problems through the lens of machine learning and mathematical modeling.
+                    </p>
+                </div>
+                <div class="md:col-span-8 space-y-12">
+                    <div class="bg-white dark:bg-slate-900 p-10 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
+                        <h3 class="text-xs font-bold uppercase tracking-widest text-primary mb-6 flex items-center gap-2">
+                            <i data-lucide="target" class="w-4 h-4"></i> <span data-en="Current Focus" data-zh="当前研究重点">Current Focus</span>
+                        </h3>
+                        <p class="text-xl leading-relaxed" data-en="My doctoral research explores the intersection of image restoration and uncertainty-aware learning. I develop denoising architectures that utilize fuzzy modeling to preserve high-frequency details in low-light environments." data-zh="我的博士研究探索了图像修复与不确定性感知学习的交集。我开发了利用模糊建模在低光环境下保留高频细节的去噪架构。">
+                            My doctoral research explores the intersection of image restoration and uncertainty-aware learning. I develop denoising architectures that utilize fuzzy modeling to preserve high-frequency details in low-light environments.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research Section -->
+        <section id="research" class="py-24 border-t border-slate-200 dark:border-slate-800">
+            <h2 class="text-5xl font-bold mb-16" data-en="Research Domains" data-zh="研究领域">Research Domains</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white dark:bg-slate-900 p-8 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-primary transition-all group">
+                    <i data-lucide="sparkles" class="w-12 h-12 text-primary mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4" data-en="Diffusion Models" data-zh="扩散模型">Diffusion Models</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm" data-en="Leveraging latent diffusion for high-fidelity synthesis and inverse problems in vision." data-zh="利用潜扩散进行高保真合成和视觉逆问题研究。">Leveraging latent diffusion for high-fidelity synthesis and inverse problems in vision.</p>
+                </div>
+                <div class="bg-white dark:bg-slate-900 p-8 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-primary transition-all group">
+                    <i data-lucide="layers" class="w-12 h-12 text-primary mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4" data-en="Image Restoration" data-zh="图像修复">Image Restoration</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm" data-en="State-of-the-art denoising and super-resolution using hybrid backbones." data-zh="使用混合骨干网络的最先进去噪和超分辨率技术。">State-of-the-art denoising and super-resolution using hybrid backbones.</p>
+                </div>
+                <div class="bg-white dark:bg-slate-900 p-8 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-primary transition-all group">
+                    <i data-lucide="brain" class="w-12 h-12 text-primary mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4" data-en="Multimodal Systems" data-zh="多模态系统">Multimodal Systems</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm" data-en="Vision-Language alignment for zero-shot reasoning and scene understanding." data-zh="视觉-语言对齐，用于零样本推理和场景理解。">Vision-Language alignment for zero-shot reasoning and scene understanding.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Publications Section -->
+        <section id="publications" class="py-24 border-t border-slate-200 dark:border-slate-800">
+            <h2 class="text-5xl font-bold mb-16" data-en="Selected Publications" data-zh="精选论文">Selected Publications</h2>
+            <div class="space-y-6">
+                <div class="bg-white dark:bg-slate-900 p-8 rounded-2xl border border-slate-200 dark:border-slate-800 flex flex-col md:flex-row gap-8 items-start hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-all">
+                    <div class="md:w-1/4">
+                        <div class="text-primary font-serif italic text-2xl">2024</div>
+                        <div class="text-xs font-bold uppercase tracking-widest opacity-60 mt-2">Nature Machine Intelligence</div>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-2xl font-bold mb-3 hover:text-primary transition-colors cursor-pointer" data-en="Latent Trajectory Mapping: A New Frontier" data-zh="潜轨迹映射：一个新前沿">Latent Trajectory Mapping: A New Frontier</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed" data-en="Synthesis of temporal dynamics within high-dimensional latent spaces." data-zh="高维潜空间内的时序动态合成。">Synthesis of temporal dynamics within high-dimensional latent spaces.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-24 border-t border-slate-200 dark:border-slate-800 mb-24">
+            <h2 class="text-5xl font-bold mb-16" data-en="Experience" data-zh="经历">Experience</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <div class="flex gap-6">
+                        <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary flex-shrink-0">
+                            <i data-lucide="check-circle" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg" data-en="Reviewer" data-zh="审稿人">Reviewer</h4>
+                            <p class="text-slate-600 dark:text-slate-400 text-sm" data-en="CVPR, ICCV, NeurIPS, ICLR (2022-Present)" data-zh="CVPR, ICCV, NeurIPS, ICLR (2022-至今)">CVPR, ICCV, NeurIPS, ICLR (2022-Present)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white dark:bg-slate-900 py-12 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <p class="text-xs uppercase tracking-widest opacity-60" data-en="© 2024 Alexandros Vaughan. Built for excellence." data-zh="© 2024 亚历山德罗斯·沃恩。为卓越而建。">© 2024 Alexandros Vaughan. Built for excellence.</p>
+            <div class="flex gap-8 text-xs font-bold uppercase tracking-widest">
+                <a href="#" class="hover:text-primary transition-colors">Scholar</a>
+                <a href="#" class="hover:text-primary transition-colors">GitHub</a>
+                <a href="#" class="hover:text-primary transition-colors">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Language State
+        let currentLang = 'en';
+        function toggleLang() {
+            currentLang = currentLang === 'en' ? 'zh' : 'en';
+            document.querySelectorAll('[data-en]').forEach(el => {
+                el.textContent = el.getAttribute(`data-${currentLang}`);
+            });
+            // Update brand name specifically if needed
+            const brand = document.getElementById('brand-name');
+            brand.textContent = currentLang === 'en' ? 'Scholarly Synthesis' : '学术综合';
+        }
+
+        // Theme State
+        function toggleTheme() {
+            const html = document.documentElement;
+            const icon = document.getElementById('theme-icon');
+            if (html.classList.contains('dark')) {
+                html.classList.remove('dark');
+                icon.setAttribute('data-lucide', 'moon');
+            } else {
+                html.classList.add('dark');
+                icon.setAttribute('data-lucide', 'sun');
+            }
+            lucide.createIcons();
+        }
+
+        // Simple scroll reveal
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700');
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
