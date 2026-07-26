@@ -172,7 +172,7 @@ function App() {
         <div className="poster-wrap" aria-label="Minimal research poster">
           <img
             src="/assets/zine-poster.png"
-            alt="Minimal zine poster with paper texture, code fragment, notebook sketch, and cobalt ink block"
+            alt="Minimal zine poster with paper texture, a researcher coding at a computer, and a cobalt image-restoration screen"
           />
         </div>
 
